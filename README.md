@@ -1,28 +1,3 @@
-<details>
-    <summary>Click to Expand</summary>
-    
-# zammad-signal
-Container-to-Container Integration
-
-# Usage
-## Create an environment file and add these variables
-```
-ZAMMAD_URL
-ZAMMAD_USER
-ZAMMAD_PASS
-SIGNAL_URL
-COUNTRY_CODE
-SIGNAL_PHONE_NUMBER
-GROUP
-```
-
-## Run docker-compose.yml
-```
-docker compose up -d
-```
-</details>
-
-
 # Signal API + Webhook Implementation
 
 # Getting Started
@@ -53,6 +28,8 @@ Open http://localhost:6060/v1/qrcodelink?device_name=signal-api in your browser,
 These environment variables can be added either through the `docker-compose.yml` file or through an environment variable `.env` file.
 
 ```
+ZAMMAD_NGINX_HOST={zammad's nginx host domain name}
+ZAMMAD_NGINX_PORT={zammad's nginx port}
 ZAMMAD_AUTH_TOKEN={token}
 ZAMMAD_GROUP={group}
 ```
